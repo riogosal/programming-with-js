@@ -2,17 +2,15 @@
   "name": "js-base-template",
   "version": "1.0.0",
   "description": "The base template to run, test and build JavaScript code.",
-  "type": "commonjs",
+  "type": "module",
   "scripts": {
-    "build": "babel src --out-dir dist",
+    "build": "tsc",
     "start": "pnpm run build && node dist/index.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@babel/cli": "^7.28.6",
-    "@babel/core": "^7.29.0",
-    "@babel/preset-env": "^7.29.2"
+    "typescript": "^6.0.2"
   }
 }
